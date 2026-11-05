@@ -19,6 +19,7 @@
 
 ### 🚀 Current Playground
 
+- 🎙️ **[WhatsApp Transcriber](https://github.com/jdelaire/whatsapp-transcriber)**: A macOS menu bar app that transcribes incoming WhatsApp voice notes and audio attachments locally with Whisper. English and French detection, graphical setup, pause/resume, and recent transcripts. Signed and notarized. [Download](https://github.com/jdelaire/whatsapp-transcriber/releases/latest)
 - 🗂️ **[SkillShelf](https://github.com/jdelaire/SkillShelf)**: macOS app that lists agent skills installed for Claude Code, Codex, Cursor, OpenCode, Grok, and Antigravity, shows where each one lives, moves unwanted ones to the Trash, and symlinks a skill into every harness. Signed, notarized, and self-updating. [Download](https://github.com/jdelaire/SkillShelf/releases/latest)
 - 🧰 **[jdstack](https://github.com/jdelaire/jdstack)**: Agent skills I write and maintain, including a multi-model creative council, a weekly iOS release cycle from backlog to App Store, and a roadmap writer.
 - 🕹️ **NeosliveR's World**: A walkable 3D arcade inspired by 1980s Tokyo, with 40 Neo Geo games, cabinet emulation, UFO catchers, and other arcade activities. [Login-protected demo](https://neosliversworld.jdelaire.com)
